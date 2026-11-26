@@ -3,9 +3,9 @@ export const CONFIG = {
   OFFLINE_MODE: false,
   ALLOW_ANON_WRITE: true,
 
-  SUPABASE_URL: 'https://fgbjglpdoirsdnkrgsqk.supabase.co',
-  SUPABASE_REST_URL: 'https://fgbjglpdoirsdnkrgsqk.supabase.co/rest/v1/',
-  SUPABASE_KEY: 'sb_publishable_VmMN054vVhhz-JCeEW4LJg_Tcp6w9zc',
+  SUPABASE_URL: 'https://kyhauoiqdurzatfzhrbf.supabase.co',
+  SUPABASE_REST_URL: 'https://kyhauoiqdurzatfzhrbf.supabase.co/rest/v1/',
+  SUPABASE_KEY: 'sb_publishable_WOxtavSdyOQynQGfXDNsQA_uD9jLfQA',
   SUPABASE_TABLE: 'products',
 
   DEFAULT_WHATSAPP: '+7 (999) 000-00-00',
