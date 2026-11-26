@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>RL MARKET — Онлайн-витрина и Мастерская</title>
+  <meta name="theme-color" content="#ea580c" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="stylesheet" href="./css/modules.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div id="toast-container"></div>
+  <div id="modal-root"></div>
+
+  <div class="app-shell">
+    <header class="top-header">
+      <div class="top-header-inner">
+        <button type="button" class="brand-trigger" id="rl-logo-trigger" title="Удерживайте 1.2 сек для режима мастера">
+          <div class="brand-logo-wrap">
+            <svg class="hold-ring" viewBox="0 0 42 42">
+              <circle id="hold-ring-circle" cx="21" cy="21" r="18" fill="none" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="113" stroke-dashoffset="113" style="opacity:0; transition:opacity 0.15s;" />
+            </svg>
+            <div class="brand-logo-box">RL</div>
+          </div>
+          <div>
+            <div class="brand-title-row">
+              <span id="app-brand-name" class="brand-title">RL MARKET</span>
+              <span id="mode-badge" class="mode-badge mode-view">ОНЛАЙН</span>
+            </div>
+            <div class="brand-subtitle">Веб-витрина • Режим мастера • Supabase</div>
+          </div>
+        </button>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="btn-master-mode-toggle" title="Включить/выключить режим мастера">✎</button>
+          <button type="button" class="icon-btn hidden" id="btn-logout-master" title="Выйти из режима мастера">⎋</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app-content" style="padding: 12px 14px 0;"></main>
+  </div>
+
+  <nav class="bottom-nav">
+    <div class="bottom-nav-inner">
+      <button type="button" class="nav-item active" data-tab="catalog">
+        <span>Каталог</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="favorites">
+        <span>Избранное</span>
+        <span id="badge-fav" class="nav-badge hidden">0</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="cart">
+        <span>Корзина</span>
+        <span id="badge-cart" class="nav-badge hidden">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
